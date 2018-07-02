@@ -10,10 +10,10 @@ The Empathy Wiki is a collection of short articles about situations that are org
 
 ## Categories
 We've organized the Empathy Wiki around the disabilities that the exercises are intended to illustrate.
-- [Low vision and colorblindness](../Low-vision-and-colorblindness)
-- [Blindness](../Blindness)
-- [Deaf, hard of hearing, or unable to speak](../Deaf-and-hard-of-hearing)
-- [Limited manual dexterity and prosthetic devices](../Limited-manual-dexterity)
-- [Mobility issues and limited strength or reach](../Mobility-issues)
-- [Cognitive issues](../Cognitive-issues)
-- [Aging](../Aging)
+- [Low vision and colorblindness](./Low-vision-and-colorblindness)
+- [Blindness](./Blindness)
+- [Deaf, hard of hearing, or unable to speak](./Deaf-and-hard-of-hearing)
+- [Limited manual dexterity and prosthetic devices](./Limited-manual-dexterity)
+- [Mobility issues and limited strength or reach](./Mobility-issues)
+- [Cognitive issues](./Cognitive-issues)
+- [Aging](./Aging)
