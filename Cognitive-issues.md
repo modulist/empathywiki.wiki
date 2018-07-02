@@ -16,6 +16,7 @@ A large percentage of participants will imagine hearing a sound effect with the 
 ![Electrical towers playing jump rope](https://thumbs-prod.si-cdn.com/fe14iFI3jtg_Qm6q0Kz1wmpbZYc=/1024x596/https://public-media.smithsonianmag.com/filer/8f/57/8f57089f-5f8d-4e3d-8c58-b2d0703bce24/pylons2016.gif)
 
 Here's another image you can practically hear:
+
 ![man mouthing holy shit](https://github.com/modulist/empathywiki/raw/master/wiki-images/holy%20shit.gif)
 
 ## Dyslexia
