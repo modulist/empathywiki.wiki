@@ -1,5 +1,5 @@
 Welcome to the Empathy Wiki!
-This GitHub project is intended to be shared environment where collaborators can post ideas for empathy workshop and other training related to accessibility. The purpose of this project is to raise awareness among designers, developers, managers, and other professionals about accessibility by reproducing scenarios.
+This GitHub project is intended to be a shared environment where collaborators can post ideas for empathy workshop and other training related to accessibility. The purpose of this project is to raise awareness among designers, developers, managers, and other professionals about accessibility by reproducing scenarios.
 
 The Empathy Wiki is organized as a collection of short articles about situations
 
