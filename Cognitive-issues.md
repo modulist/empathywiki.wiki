@@ -15,8 +15,7 @@ A large percentage of participants will imagine hearing a sound effect with the 
 
 ![Electrical towers playing jump rope](https://thumbs-prod.si-cdn.com/fe14iFI3jtg_Qm6q0Kz1wmpbZYc=/1024x596/https://public-media.smithsonianmag.com/filer/8f/57/8f57089f-5f8d-4e3d-8c58-b2d0703bce24/pylons2016.gif)
 
-Or you can hear the words said here:
-![man mouthing words](https://www.dropbox.com/s/6isjnn3c6895cu9/holy%20shit.gif)
+Here's a link to another funny GIF you can hear: [[link](https://www.dropbox.com/s/6isjnn3c6895cu9/holy%20shit.gif)]
 
 
 ## Dyslexia
