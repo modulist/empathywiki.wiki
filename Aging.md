@@ -16,3 +16,5 @@ Try to remember a strong-but-pronounceable password. Let participants stare at t
 
 16 characters:
 **`quitYloGerSeEdIS`**
+
+As a variant, try generating an 8-character username and having participants recall the username and a password as well.
