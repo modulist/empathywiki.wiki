@@ -15,11 +15,14 @@ A large percentage of participants will imagine hearing a sound effect with the 
 
 ![Electrical towers playing jump rope](https://thumbs-prod.si-cdn.com/fe14iFI3jtg_Qm6q0Kz1wmpbZYc=/1024x596/https://public-media.smithsonianmag.com/filer/8f/57/8f57089f-5f8d-4e3d-8c58-b2d0703bce24/pylons2016.gif)
 
+Or you can hear the words said here:
+![man mouthing words](https://www.dropbox.com/s/6isjnn3c6895cu9/holy%20shit.gif)
+
 
 ## Dyslexia
-### Scenario: Your brain has difficulty keeping infromation in order, especially when reading.
+### Scenario: Your brain has difficulty keeping information in order, especially when reading.
 ### Excercise #1: Try reading with dyslexia (1)
-Here's a link to Codepen for a simulator written in Javascript. This pen can be cloned locally, and you can modify the text that it uses. [[link](https://codepen.io/Liight/pen/yOexqo)]
+Here's a link to Codepen for a [simulator written in Javascript](https://codepen.io/Liight/pen/yOexqo). This pen can be cloned locally, and you can modify the text that it uses. [[link](https://codepen.io/Liight/pen/yOexqo)]
 
 ### Exercise 2: Try reading with dyslexia (2)
 Here's a link to an older [dyslexia simulator](https://webaim.org/simulations/dyslexia-sim.html) from WebAIM, built in Flash. [[link](https://webaim.org/simulations/dyslexia-sim.html)]
