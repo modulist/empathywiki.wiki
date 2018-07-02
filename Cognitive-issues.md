@@ -18,11 +18,11 @@ A large percentage of participants will imagine hearing a sound effect with the 
 
 ## Dyslexia
 ### Scenario: Your brain has difficulty keeping infromation in order, especially when reading.
-### Excercise #1: Javascript Dyslexia Simulator
+### Excercise #1: Try reading with dyslexia (1)
 Here's a link to Codepen for a simulator written in Javascript. This pen can be cloned locally, and you can modify the text that it uses. [[link](https://codepen.io/Liight/pen/yOexqo)]
 
-### Exercise 2:
-Here's a link to an alternate [dyslexia simulator](https://webaim.org/simulations/dyslexia-sim.html) from WebAIM, built in Flash. [[link](https://webaim.org/simulations/dyslexia-sim.html)]
+### Exercise 2: Try reading with dyslexia (2)
+Here's a link to an older [dyslexia simulator](https://webaim.org/simulations/dyslexia-sim.html) from WebAIM, built in Flash. [[link](https://webaim.org/simulations/dyslexia-sim.html)]
 The simulator illustrates the following symptoms of dyslexia:
 - letter reversals - **d** for **b**
 - word reversals - **tip** for **pit**
