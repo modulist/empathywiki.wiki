@@ -34,3 +34,7 @@ The simulator illustrates the following symptoms of dyslexia:
 - may confuse small words - **at** for **to**, **said** for **and**, **does** for **goes**
 - spelling difficulty - different spellings for the same word on the same page
 
+### Exercise 3: See how Microsoft Learning Tools help a child with dyslexia read for the first time.
+
+- Watch [Andrew reads for the first time with Microsoft Learning Tools](https://www.youtube.com/watch?v=vXWAhDEJ_WA)
+- Try the free [Immersive Reader}(https://www.onenote.com/learningtools) by Microsoft for yourself.
