@@ -21,7 +21,7 @@ Here's another image you can practically hear:
 
 ## Dyslexia
 ### Scenario: Your brain has difficulty keeping information in order, especially when reading.
-### Excercise #1: Try reading with dyslexia (1)
+### Exercise 1: Try reading with dyslexia (1)
 Here's a link to Codepen for a [simulator written in Javascript](https://codepen.io/Liight/pen/yOexqo). This pen can be cloned locally, and you can modify the text that it uses. [[link](https://codepen.io/Liight/pen/yOexqo)]
 
 ### Exercise 2: Try reading with dyslexia (2)
