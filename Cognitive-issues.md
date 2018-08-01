@@ -37,4 +37,4 @@ The simulator illustrates the following symptoms of dyslexia:
 ### Exercise 3: See how Microsoft Learning Tools help a child with dyslexia read for the first time.
 
 - Watch [Andrew reads for the first time with Microsoft Learning Tools](https://www.youtube.com/watch?v=vXWAhDEJ_WA)
-- Try the free [Immersive Reader}(https://www.onenote.com/learningtools) by Microsoft for yourself.
+- Try the free [Immersive Reader](https://www.onenote.com/learningtools) by Microsoft for yourself.
