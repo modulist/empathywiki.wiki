@@ -21,7 +21,13 @@ Part 2
 4. Attempt to trace the same star pattern by only looking at it in the mirror.
 5. Using the stop watch, record the amount of time it takes you to trace the star shape using only the mirror.
 6. Compare the difference in your times. 
-### Requirements: You will need a star pattern for the user to trace, marker, free standing mirror, stop watch, and a file folder. 
+### Requirements: 
+You will need 
+* star pattern for the user to trace
+* marker
+* free standing mirror
+* stop watch
+* file folder 
 
 ## Synaesthesia
 ### Scenario: Mixing senses
