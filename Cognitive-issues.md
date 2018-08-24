@@ -13,6 +13,7 @@ Part 1
 1. You will use the star pattern and marker. 
 2. Using the stop watch, time how long it takes you to trace the star shape.
 3. Record your time. 
+
 Part 2
 1. Place the mirror in front of you.
 2. Lay the star pattern in between you and the mirror. 
