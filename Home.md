@@ -17,4 +17,3 @@ We've organized the Empathy Wiki around the disabilities that the exercises are 
 - [Mobility issues and limited strength or reach](./Mobility-issues)
 - [Cognitive issues](./Cognitive-issues)
 - [Aging](./Aging)
-- [Speech issues](./Speech-issues)
