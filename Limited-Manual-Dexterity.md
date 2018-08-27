@@ -60,5 +60,5 @@ Put rubber bands around the knuckles of the first four fingers in your dominant 
 Put on gloves backwards. Try to open a door or pick up a pen. Try to use the physical parts of your phone (e.g., volume buttons, on/off switch, home button). Questions for discussion:
 1. How did you feel?
 1. After doing this exercise, will it change how you develop an app, web-page, or email?
-###Requirements:
+### Requirements:
 * gloves
