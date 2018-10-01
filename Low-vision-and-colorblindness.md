@@ -10,11 +10,22 @@ Use the image below to explain that sometimes we are temporarily impaired in way
 ## General Low Vision
 ### Scenario: Low vision with various simulations googles
 ### Exercise: Remote control comparison
-Put any variety of low vision simulation googles on and attempt to find the power button, or volume control on a universal remote versus a tactile remote. Then ask yourself which one was easier.
+Put any variety of low vision simulation goggles on and attempt to find the power button or volume control on a universal remote versus a tactile remote. Then ask yourself which one was easier.
 ### Requirements:
 * low vision simulation google, any variety
 * universal remote
 * tactile remote
+
+---
+
+### Scenario: VR simulation of Low vision
+### Exercise: Eyeware simulation
+Using a low-end VR headset (such as a Google Cardboard VR viewer), start the Eyeware app, and run a few of the simulations of various types of color blindness, retina pigmentosa, cataracts, etc.
+
+### Requirements:
+* fast smartphone with a full charge
+* VR goggles with focus adjustment
+* Eyeware app
 
 ---
 
