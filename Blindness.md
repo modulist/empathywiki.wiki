@@ -7,6 +7,7 @@ Open the screen reader you have access to (i.e. JAWS, NVDA). Open a browser. Clo
 * screen reader
 * black out eye wear optional
 * internet access
+
 ---
 ### Scenario:
 Keyboard only navigation
@@ -15,6 +16,7 @@ If you do not have access to a screen reader, you can still experience a similar
 If a website is coded correctly and accessibly, the tab key will move your cursor in a logical order through all active elements on the page. The Enter key will activate a selected action element such as a button or drop down list. 
 ### Requirements:
 * internet access
+
 ---
 ### Scenario:
 Screen Reader Simulation
@@ -23,7 +25,8 @@ Navigate to https://webaim.org/simulations/screenreader and follow the steps to 
 ### Requirements:
 * internet access
 ### Venue:
-website
+* website
+
 ---
 ### Scenario:
 Low Vision Simulation
