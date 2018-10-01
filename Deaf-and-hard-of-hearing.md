@@ -5,6 +5,6 @@ Try a hearing simulation to get an idea of what is is like to have Presbycusis (
 
 ---
 
-###Tinnitus simulation
+### Tinnitus simulation
 
 [Auditory examples – sounds of tinnitus](http://www.hearing.nihr.ac.uk/public/auditory-examples-sounds-of-tinnitus)
