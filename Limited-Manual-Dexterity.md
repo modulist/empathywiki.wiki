@@ -8,6 +8,8 @@ With poms poms in a bowl, use a typical spoon to attempt to pick up the poms pom
 * pom poms (or substitute with small marbles or rocks)
 * bowl
 
+---
+
 ### Scenario: Activities of Daily Living
 ### Exercise:
 Place an ADL cuff on your hand. Insert a typical fork into the ADL cuff. Without moving your fingers, use the ADL cuff to lift yarn out of bowl as if it where spaghetti. 
@@ -17,6 +19,8 @@ Place an ADL cuff on your hand. Insert a typical fork into the ADL cuff. Without
 * yarn strings
 * bowl
 
+---
+
 ### Scenario: Arthritis
 ### Exercise:
 Place several rubber bands around your dominant hand, tight enough to add some resistance but not so tight that it is cutting off your circulation. Try picking up a typical, basic stylus. Notice the difficulty in picking up a typical thin and slick stylus. Next, try picking up a gummy grip triangular-shaped stylus such as the Kensington GummyGrip stylus. Notice how the width, triangular shape, and gummy grip work together to make it easy to pick up and use. 
@@ -24,6 +28,8 @@ Place several rubber bands around your dominant hand, tight enough to add some r
 * rubber bands
 * typical stylus
 * gummy grip variety of stylus (typically marketed for children who are still developing their dexterity, but also works well for arthritic hands; i.e. Kensington GummyGrip stylus)
+
+---
 
 ### Scenario: Switch control
 ### Exercise:
@@ -34,6 +40,8 @@ To add a bit more excitement to this exercise try putting mittens or boxing glov
 ### Requirements:
 * iPad
 * switch control with two switches
+
+---
 
 ### Scenario: Immobilized Arm
 ### Exercise:
@@ -46,6 +54,8 @@ Put your dominant arm in a sling. Try to open a door, shake someone's hand or co
 ### Requirements:
 * Sling
 
+---
+
 ### Scenario: Arthritic Fingers
 ### Exercise:
 Put rubber bands around the knuckles of the first four fingers in your dominant hand. You want to create resistance, not cut off your circulation. try typing a text message on a phone or tablet or use your computer to navigate the web. Questions for discussion:
@@ -54,6 +64,8 @@ Put rubber bands around the knuckles of the first four fingers in your dominant 
 ### Requirements:
 * Mobile device or computer
 * rubber bands
+
+---
 
 ### Scenario: Limited Hand Function
 ### Exercise:
