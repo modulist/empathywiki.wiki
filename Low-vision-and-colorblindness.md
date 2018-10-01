@@ -5,6 +5,8 @@ Use the image below to explain that sometimes we are temporarily impaired in way
 
 ![split image comparing dirty window to cataracts](https://github.com/modulist/empathywiki/blob/master/wiki-images/dirty-window-cataracts.jpg)
 
+---
+
 ## General Low Vision
 ### Scenario: Low vision with various simulations googles
 ### Exercise: Remote control comparison
@@ -13,6 +15,8 @@ Put any variety of low vision simulation googles on and attempt to find the powe
 * low vision simulation google, any variety
 * universal remote
 * tactile remote
+
+---
 
 ### Scenario: TalkBack/Voice Assistant
 ### Exercise: TalkBack/Voice Assistant
