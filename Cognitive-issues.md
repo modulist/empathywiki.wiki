@@ -6,8 +6,11 @@ It usually takes participants a good 10 seconds to be able to explain the optica
 
 ![Elephant Optical Illusion](https://infohost.nmt.edu/~armiller/illusion/jpeg/elephant5.jpg)
 
+---
+
 ### Scenario: spacial disorientation
 Skills that people use every day, like talking, typing, writing, or walking, become automatic, and rely on the brain’s implicit muscle memory. This memory is largely unconscious, but very important in completing everyday tasks without spending lots of effort thinking about how to interact with the world. Some cognitive disabilities that result because of changes to the brain – such as a TBI or stroke – cause impairments to these automatic functions. Relearning these simple, implicit skills can be incredibly challenging. This exercise will test your brain, to see if it can figure out what to do when your eyes tell you something different from what you’ve come to expect. It simulates learning, or having to re-learn, a new motor skill.
+
 ### Exercise: Tracing a star pattern
 Part 1
 1. You will use the star pattern and marker. 
@@ -21,6 +24,7 @@ Part 2
 4. Attempt to trace the same star pattern by only looking at it in the mirror.
 5. Using the stop watch, record the amount of time it takes you to trace the star shape using only the mirror.
 6. Compare the difference in your times. 
+
 ### Requirements: 
 You will need 
 * star pattern for the user to trace
@@ -28,6 +32,8 @@ You will need
 * free standing mirror
 * stop watch
 * file folder 
+
+---
 
 ## Synaesthesia
 ### Scenario: Mixing senses
@@ -41,6 +47,8 @@ A large percentage of participants will imagine hearing a sound effect with the 
 Here's another image you can practically hear:
 
 ![man mouthing holy shit](https://github.com/modulist/empathywiki/raw/master/wiki-images/holy%20shit.gif)
+
+---
 
 ## Dyslexia
 ### Scenario: Your brain has difficulty keeping information in order, especially when reading.
