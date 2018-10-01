@@ -69,3 +69,55 @@ The simulator illustrates the following symptoms of dyslexia:
 
 - Watch [Andrew reads for the first time with Microsoft Learning Tools](https://www.youtube.com/watch?v=vXWAhDEJ_WA)
 - Try the free [Immersive Reader](https://www.onenote.com/learningtools) by Microsoft for yourself.
+
+### Exercise 4: Dyslexia Decoding Simulation 
+
+To simulate what decoding words might be like for a person with dyslexia, use the following table to help you understand the paragraph after it. 
+
+<table>
+<tr>
+<th>When you see...</th>
+<th>Decode it to...</th>
+</tr>
+<tr>
+<td>X</td>
+<td>d or t</td>
+</tr>
+<tr>
+<td>q</td>
+<td>m</td>
+</tr>
+<tr>
+<td>z</td>
+<td>g</td>
+</tr>
+<tr>
+<td>p</td>
+<td>b</td>
+</tr>
+<tr>
+<td>b</td>
+<td>p</td>
+</tr>
+<tr>
+<td>ed</td>
+<td>ing</td>
+</tr>
+<tr>
+<td>i</td>
+<td>e</td>
+</tr>
+<tr>
+<td>o</td>
+<td>i</td>
+</tr>
+</table>
+
+Accorxed xo the CDC, all chilxren neex ax leasx 60 qinuxes of aeropic acxivixy every xay. Juqbed, rixed pikes, swiqqed, runned, prisk walked, and cliqbed on blayzrounx equibqenx are soqe of the ways exercise can pe incluxex in a chilx’s xay. ADHD xibs for acxive chilxren incluxe zexxed enough exercise; however, chilxren with ADHD or similar symbxoqs qay neex qore then the 60 qinuxe qiniquq.
+
+#### How did you do? 
+
+Were you able to read the whole paragraph? It is challenging and time consuming to read. Here is the decoded paragraph.
+
+<blockquote>According to the CDC, all children need at least 60 minutes of aerobic activity every day. Jumping, riding bikes, swimming, running, brisk walking, and climbing on playground equipment are some of the ways exercise can be included in a child’s day. ADHD Tips for active children include getting enough exercise; however, children with ADHD or similar symptoms may need more then the 60 minute minimum.</blockquote>
+Source of <a href="http://learnwithemily.com/reading/dyslexia-and-fatigue/">Dyslexia Decoding Simulation</a>
