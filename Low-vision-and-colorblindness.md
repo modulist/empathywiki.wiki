@@ -13,6 +13,7 @@ Use the image below to explain that sometimes we are temporarily impaired in way
 Put any variety of low vision simulation goggles on and attempt to find the power button or volume control on a universal remote versus a tactile remote. Then ask yourself which one was easier.
 ### Requirements:
 * low vision simulation google, any variety
+* Alternative to simulation googles: smear Vaseline on a pair of readers/glasses 
 * universal remote
 * tactile remote
 
