@@ -33,6 +33,19 @@ You will need
 * stop watch
 * file folder 
 
+### Exercise: Tracing Alternative #1
+This exercise will test your brain, to see if it can figure out what to do when your eyes tell you something different from what you’ve come to expect. It simulates learning, or having to re-learn, a new motor skill. 
+1. Open the Project Neuron Mirror Tracing Game.
+2. Follow the instructions to choose a shape and trace it normally, as well as in a "simulated mirror."
+3. Compare your results on time and accuracy. The first shape represents your brain's ability to use its knowledge of the world and implicit muscle memory. the second shape represents the challenges someone with a cognitive disability might face learning or re-learning a task. You can also see how others did on this on this task in the Mirror Tracing Gallery.
+
+### Exercise: Tracing Alternative #2
+Cognitive load refers to how much mental effort it takes to perform a task or tasks. Driving your car on a familiar, empty country road is an example of when someone would likely have a low cognitive load. Driving a rental car in a new city during rush hour while trying to have a phone conversation with your boss is an example of when someone would likely experience a high cognitive load. Having to attend to multiple, complex tasks at once can be difficult and taxing. 
+
+Performing tasks with a high cognitive load simulates some of the challenges people with intellectual disabilities may face during their everyday experiences. WebAIM’s cognitive disability simulation attempts to provide the user with an understanding of the experience a person with a cognitive impairment might experience while navigating a website. Poorly designed webpages can increase a user’s cognitive load and make it more difficult to complete the necessary tasks. 
+
+1. Open the WebAIM Cognitive Disability Simulation
+2. Follow the instructions to complete the tasks within the sample website. 
 ---
 
 ## Synaesthesia
