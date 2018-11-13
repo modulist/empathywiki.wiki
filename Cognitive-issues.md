@@ -8,7 +8,7 @@ It usually takes participants a good 10 seconds to be able to explain the optica
 
 ---
 
-### Scenario: spacial disorientation
+### Scenario: Spacial disorientation
 Skills that people use every day, like talking, typing, writing, or walking, become automatic, and rely on the brain’s implicit muscle memory. This memory is largely unconscious, but very important in completing everyday tasks without spending lots of effort thinking about how to interact with the world. Some cognitive disabilities that result because of changes to the brain – such as a TBI or stroke – cause impairments to these automatic functions. Relearning these simple, implicit skills can be incredibly challenging. This exercise will test your brain, to see if it can figure out what to do when your eyes tell you something different from what you’ve come to expect. It simulates learning, or having to re-learn, a new motor skill.
 
 ### Exercise: Tracing a star pattern
@@ -26,7 +26,6 @@ Part 2
 6. Compare the difference in your times. 
 
 ### Requirements: 
-You will need 
 * star pattern for the user to trace
 * marker
 * free standing mirror
